@@ -1,0 +1,67 @@
+# Lumaro Global - Project Rules
+
+## Tech Stack
+- Next.js 16+ (App Router)
+- React 19+
+- TypeScript
+- Tailwind CSS 4+
+- Instant DB (database)
+
+## Code Style
+- Use TypeScript for all files
+- Use functional components with hooks
+- Prefer named exports
+- Use PascalCase for components
+- Use camelCase for variables and functions
+- Use kebab-case for file names (except components which use PascalCase)
+
+## Component Guidelines
+- Each component should be in its own file
+- Use TypeScript interfaces for props
+- Keep components focused and reusable
+- Extract complex logic into custom hooks
+- Use "use client" directive for client-side interactivity
+
+## Styling Rules
+- Use Tailwind CSS utility classes
+- Theme colors: orange, yellow, brown (defined in globals.css)
+- Maintain consistent spacing (Tailwind spacing scale)
+- Ensure WCAG AA contrast ratios
+- Mobile-first responsive design
+- Use semantic HTML elements
+
+## File Organization
+- Components in `/components`
+- Utilities in `/lib`
+- Static assets in `/public`
+- App pages/routes in `/app`
+
+## Database (Instant DB)
+- All DB queries should use Instant DB React hooks
+- Define schemas in `lib/db.ts`
+- Use environment variables for app ID
+- Handle loading and error states
+
+## Image Handling
+- Use Next.js Image component for local images
+- External images from Unsplash (configured in next.config.ts)
+- Always provide alt text for accessibility
+- Use appropriate image sizes
+
+## Performance
+- Lazy load images below the fold
+- Use Next.js automatic code splitting
+- Optimize bundle size
+- Use dynamic imports for heavy components
+
+## Accessibility
+- Semantic HTML
+- ARIA labels where needed
+- Keyboard navigation support
+- Focus management
+- Color contrast compliance
+
+## Git Workflow
+- Meaningful commit messages
+- Run linter before committing
+- Test locally before pushing
